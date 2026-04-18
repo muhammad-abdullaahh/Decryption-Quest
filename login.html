@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Gateway | Decryption Quest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container" id="login-container">
+        <h1>Secure Login</h1>
+        <p>Enter the decrypted credentials to gain access.</p>
+        
+        <form id="login-form">
+            <div class="input-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" placeholder="Decrypted Username" required>
+            </div>
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Decrypted Password" required>
+            </div>
+            <button type="submit" class="btn">Login</button>
+            <div id="error-msg" class="error-msg">Access Denied. Check your decryption.</div>
+        </form>
+    </div>
+
+    <div class="container" id="success-screen">
+        <div class="success-icon">✓</div>
+        <h1>You Did It!</h1>
+        <p>Access has been granted to the main system. You have successfully bypassed the encryption.</p>
+        <button class="btn" onclick="location.reload()">Reset Challenge</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
